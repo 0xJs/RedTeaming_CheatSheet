@@ -102,6 +102,7 @@ theHarvester -d <DOMAIN> -b google -l 500
 - https://namechk.com/
 - https://whatsmyname.app/
 - https://namecheckup.com/
+- [UserSearch](https://usersearch.com/) - Username research with integrated premium OSINT data; limited free username checks, with an account required for full access and payment for premium data.
 
 #### WhatsMyName
 - https://github.com/WebBreacher/WhatsMyName
